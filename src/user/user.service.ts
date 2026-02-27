@@ -1,8 +1,9 @@
 import { Injectable } from '@nestjs/common';
+import { RegisterDto } from 'src/auth/dto/register.dto';
 
 @Injectable()
 export class UserService {
-    createUser() {
-        return { message: 'User created successfully!'}
+    createUser(dto: RegisterDto) {
+        console.log("User data", dto);
     }
 }
